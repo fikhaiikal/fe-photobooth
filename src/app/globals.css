@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+  --monostrip-terracotta: #7b4335;
+  --monostrip-cream: #faf7f4;
+}
+
+@theme inline {
+  --color-monostrip-terracotta: var(--monostrip-terracotta);
+  --color-monostrip-cream: var(--monostrip-cream);
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-playfair), ui-serif, Georgia, serif;
+}
+
+body {
+  margin: 0;
+}
